@@ -1,0 +1,32 @@
+Apr 08 11:12:50.516 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Apr 08 11:12:50.517 HYPERVISOR: Started on IP = localhost, TCP port = 57032.
+Apr 08 11:12:50.981 HYPERVISOR: exec_cmd: hypervisor version 
+Apr 08 11:12:50.985 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips 
+Apr 08 11:12:50.994 GENERAL: working_dir=C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips
+Apr 08 11:12:50.995 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips\d2cdc6e2-3c9f-40b6-85e3-81675ed382d4 
+Apr 08 11:12:50.996 GENERAL: working_dir=C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips\d2cdc6e2-3c9f-40b6-85e3-81675ed382d4
+Apr 08 11:12:50.997 HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+Apr 08 11:12:51.000 VM: VM R1 created.
+Apr 08 11:12:51.003 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Apr 08 11:12:51.004 HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+Apr 08 11:12:51.006 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Apr 08 11:12:51.010 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Apr 08 11:12:51.010 HYPERVISOR: exec_cmd: vm get_status R1 
+Apr 08 11:12:51.010 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60aa1da0 
+Apr 08 11:12:51.012 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/MSI/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25d.image 
+Apr 08 11:12:51.013 HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c401.31ec.0000 
+Apr 08 11:12:51.015 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Apr 08 11:12:51.016 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+Apr 08 11:12:51.172 HYPERVISOR: exec_cmd: nio create_udp udp-c7905820-0d59-41bb-938c-6eb9cbe2868f 10001 127.0.0.1 10002 
+Apr 08 11:12:51.897 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-c7905820-0d59-41bb-938c-6eb9cbe2868f 
+Apr 08 11:12:51.898 HYPERVISOR: exec_cmd: vm get_status R1 
+Apr 08 11:20:47.396 HYPERVISOR: exec_cmd: vm get_status R1 
+Apr 08 11:20:47.398 HYPERVISOR: exec_cmd: vm slot_remove_nio_binding R1 0 0 
+Apr 08 11:20:47.407 HYPERVISOR: exec_cmd: nio delete udp-c7905820-0d59-41bb-938c-6eb9cbe2868f 
+Apr 08 11:20:47.671 HYPERVISOR: exec_cmd: vm get_status R1 
+Apr 08 11:20:47.674 HYPERVISOR: exec_cmd: vm extract_config R1 
+Apr 08 11:20:47.679 HYPERVISOR: exec_cmd: vm delete R1 
+Apr 08 11:20:47.679 VM: VM R1 destroyed.
+Apr 08 11:20:47.680 HYPERVISOR: exec_cmd: hypervisor stop 
+Apr 08 11:20:47.777 HYPERVISOR: Stopped.
+Apr 08 11:20:47.779 GENERAL: reset done.

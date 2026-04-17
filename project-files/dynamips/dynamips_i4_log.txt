@@ -1,0 +1,27 @@
+Mar 31 03:29:30.840 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Mar 31 03:29:30.841 HYPERVISOR: Started on IP = localhost, TCP port = 56497.
+Mar 31 03:29:31.154 HYPERVISOR: exec_cmd: hypervisor version 
+Mar 31 03:29:31.157 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips 
+Mar 31 03:29:31.169 GENERAL: working_dir=C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips
+Mar 31 03:29:31.170 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips\d2cdc6e2-3c9f-40b6-85e3-81675ed382d4 
+Mar 31 03:29:31.170 GENERAL: working_dir=C:\Users\MSI\GNS3\projects\Emergency_Network\project-files\dynamips\d2cdc6e2-3c9f-40b6-85e3-81675ed382d4
+Mar 31 03:29:31.171 HYPERVISOR: exec_cmd: vm create R1 1 c3745 
+Mar 31 03:29:31.175 VM: VM R1 created.
+Mar 31 03:29:31.176 HYPERVISOR: exec_cmd: vm set_con_tcp_port R1 5000 
+Mar 31 03:29:31.177 HYPERVISOR: exec_cmd: c3745 get_mac_addr R1 
+Mar 31 03:29:31.180 HYPERVISOR: exec_cmd: vm set_disk0 R1 0 
+Mar 31 03:29:31.180 HYPERVISOR: exec_cmd: vm set_exec_area R1 64 
+Mar 31 03:29:31.181 HYPERVISOR: exec_cmd: vm get_status R1 
+Mar 31 03:29:31.181 HYPERVISOR: exec_cmd: vm set_idle_pc R1 0x60aa1da0 
+Mar 31 03:29:31.182 HYPERVISOR: exec_cmd: vm set_ios R1 C:/Users/MSI/GNS3/images/IOS/c3745-adventerprisek9-mz.124-25d.image 
+Mar 31 03:29:31.183 HYPERVISOR: exec_cmd: c3745 set_mac_addr R1 c401.31ec.0000 
+Mar 31 03:29:31.184 HYPERVISOR: exec_cmd: vm set_nvram R1 256 
+Mar 31 03:29:31.184 HYPERVISOR: exec_cmd: vm set_ram R1 256 
+Mar 31 03:29:31.473 HYPERVISOR: exec_cmd: nio create_udp udp-e3bc6671-76a5-4e14-9bc4-2265589644fb 10001 127.0.0.1 10002 
+Mar 31 03:29:31.841 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R1 0 0 udp-e3bc6671-76a5-4e14-9bc4-2265589644fb 
+Mar 31 03:29:31.842 HYPERVISOR: exec_cmd: vm get_status R1 
+Mar 31 03:29:52.852 HYPERVISOR: exec_cmd: vm get_status R1 
+Mar 31 03:29:52.852 HYPERVISOR: exec_cmd: vm extract_config R1 
+Mar 31 03:30:03.940 HYPERVISOR: Stopped.
+Mar 31 03:30:03.941 VM: VM R1 destroyed.
+Mar 31 03:30:03.944 GENERAL: reset done.
